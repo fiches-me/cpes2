@@ -71,13 +71,33 @@ We choose a list of *predictor variable* and apply the strongest one to make two
 
 The original AID is too agressive: it find relationships with everything, sometime linking thinks that where just correlated by chance. *So it's harder to separate meaningful from meaningless relations.*
 
+Furthermore, some other key issues can be spotted:
+
+1. Require a large data sample
+2. The technique does not take correlated variables into consideration. Some links could be wrong.
+3. 
+
 ## What is a genetic operator? Name 3 of them. 
+
+Generic operators are tools used into code of genetic algorithm. They take the best(s) candidate from a generation and apply algorithms to them to create a new generation, hopefully better.
+
+The three of them are **cross-over**, **switch** and **translocation**.
 
 ## Describe how the **cross-over** operator work
 
+The cross-over operator take two (hopefully the best) trees and switch two sub-trees, in a specific scenario :
+
+1. Both subtrees need to be in the same relative position, eg left one. *So it can't be a root neither a leaf node.*
+2. Subtrees must be differents
+3. *The size of the tree must be preserved*
+
 ## Describe how the **switch** operator work
 
+The switch operator take a tree (and a specific node) and reverse the order of the two child subtrees. Negative became positive and vice-versa (or left and right, depending on the vocabulary used).
+
 ## Describe how the **translocation** operator work
+
+Same as crossover, but inside the same tree. Same level required.
 
 ## Explain a problem encountered on previous genetic algorithm on binary trees 
 
