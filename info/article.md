@@ -101,4 +101,28 @@ Same as crossover, but inside the same tree. Same level required.
 
 ## Explain a problem encountered on previous genetic algorithm on binary trees 
 
-## What is a reproduction operator? Why does the given family represent a xxx
+> ✨ AI Generated
+
+Previous implementations of genetic algorithms on binary trees—as well as the classical decision tree algorithms they aimed to improve—encountered several key problems:
+
+### 1. Destruction of High-Fitness Trees by Unrestricted Operators
+
+Earlier genetic algorithm implementations on binary trees (such as those by Van Hove & Verschoren or standard Genetic Programming) used **unrestricted genetic operators**. Because their crossover and translocation operators randomly exchanged subtrees without imposing structural constraints, they frequently disrupted existing tree structures. As a result, crossing two high-fitness parent trees often produced two low-fitness offspring rather than preserving good building blocks.
+
+### 2. Inefficiency of Absolute Fitness Functions
+
+Early GA attempts tried to optimize the physical shape of the decision tree by using an **absolute fitness function**, which evaluated structural attributes like height, width, or symmetry. Experimental testing showed this approach was very inefficient: the algorithm wasted significant computational power attempting to determine the optimal tree shape rather than focusing on finding the optimal node content. (The authors resolved this in `genAID` by keeping the tree structure fixed as complete binary trees.)
+
+### 3. Shortcomings of Traditional Non-Genetic Decision Trees (AID)
+
+Classical decision tree techniques like **AID (Automatic Interaction Detector)** suffered from major structural flaws that genetic algorithms were introduced to fix:
+
+- **Over-aggression & Spurious Relations**: AID was overly aggressive at finding relationships, often identifying chance or meaningless dependencies while ignoring correlated variables.
+- **Instability Across Samples**: Multiple samples taken from the very same population frequently resulted in drastically different explanatory tree structures.
+- **Sensitivity to Asymmetric Variables**: Asymmetric dependent variables caused the algorithm to repeatedly split off tiny sub-groups, while asymmetric predictors lost predictive power.
+
+## What is a reproduction operator? Why does the given family represent a probability?
+
+The probability function is $p(A) = \frac{f(A)}{\sum_{B \in T} f(B)}$. As the Probabilities Sum to 1 & values are bounded between 0 and 1, its' indeed a valid probability.
+
+The **reproduction operator** is the selection mechanism that uses this probability function to pick candidate parent trees for the next generation.
