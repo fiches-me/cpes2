@@ -16,7 +16,7 @@ order: 4
 - Obligation de loyauté pendant le travail et les vacances.
 
 **Droit de retrait**
-- S'il y a un danger extérieur à la profession, on ne peut pas utiliser le droit de retrait.
+- S'il y a un danger extérieur à la profession, on ne peut pas utiliser le droit de retrait[^1].
 - Si une autre personne est en danger (sans que le salarié lui-même soit face à un danger grave et imminent pour sa vie ou sa santé), ce n'est pas possible non plus.
 
 **Obligation de discrétion et de secret**
@@ -79,21 +79,21 @@ Il y a obligation d'informer le candidat des conditions et des dispositifs de su
 ## Rédaction du règlement interieur
 
 Certaines mesures **doivent figurer** :
-- règles d'hygiène et de sécurité
-- Normes autour du statut de lanceur d’alerte. → se heurte au secret des affaires
-- Affichage des normes concernant le harcèlement moral/sexuel et les agissements sexistes.
-- Toutes les normes qui concernent la discipline et l’échelle des peines susceptibles d’être applicables (mutation, blâme, etc.)
+- règles d'**hygiène** et de **sécurité**
+- Normes autour du statut de **lanceur d’alerte**. → se heurte au secret des affaires
+- Affichage des normes concernant le **harcèlement moral/sexuel** et les **agissements sexistes**.
+- Toutes les normes qui concernent la discipline et l’échelle des peines susceptibles d’être applicables (*mutation, blâme, etc.*)
 - On liste un certain nombre de normes accessibles par le code du travail.
-- Il faut afficher le principe de neutralité (extrêmement difficile ; surtout dans entreprise de tendances) quidésormais est susceptible de gouverner les entreprises.
+- Il faut afficher le **principe de neutralité** (extrêmement difficile ; surtout dans entreprise de tendances) qui désormais est susceptible de gouverner les entreprises.
 
 D'autres sont **interdites** :
 - toutes les clauses qui vont être non conformes aux lois et aux règlements.
 - clauses sur les secret des correspondances interdit
-	- clauses qui permettent l’ouverture systématique du courrier du salarié.
+	- clauses qui permettent *l’ouverture systématique du courrier du salarié*.
 - clauses sur la liberté des salariés
-	- les salariés ont toutes possibilités d’échanger sur des questions d’orientations politiques/religieuses.
-	- interdiction d’imposer une heure de sport au début du travail.
-	- interdiction de l’employeur à forcer ses salariés à chanter, siffler, danser, etc.
+	- **les salariés ont toutes possibilités d’échanger sur des questions d’orientations politiques/religieuses**.
+	- interdiction d’imposer une *heure de sport au début du travail*.
+	- interdiction de l’employeur à forcer ses salariés à *chanter, siffler, danser, etc*.
 
 ## Le contrôle de l’activité du salarié
 
@@ -145,3 +145,5 @@ Pour être licite, un dispositif de surveillance doit respecter trois principes 
 
 **On ne peut pas accéder au mails personnels.**
 Les fichiers sur un ordinateur professionnels sont présumés à caractère professionnel. Idem pour une clef USB branchée. On peut consulter **même sans la présence du salarié.**
+
+[^1]: Le droit de retrait permet à tout salarié en France de quitter immédiatement une situation de travail présentant un danger grave et imminent, sans l’accord de l’employeur, conformément à l’article L4131‑1 du Code du travail.** Il doit avertir l’employeur et ne peut être sanctionné si son retrait est justifié.
