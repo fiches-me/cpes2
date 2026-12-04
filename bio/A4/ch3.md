@@ -198,3 +198,61 @@ Il y a 4 cavités, séparés en deux cotés droit et gauche. Chacune possède un
 Si le sang se mélange (trou dans l'inerventriculaire), l'enfant est hématosé 
 
 ![[Pasted image 20261123153339.png]]
+
+Le **Volume d'Éjection Systolique** (*VES*) correspond au volume de sang éjecté dans les artères reliées au cœur (**aorte** et **artère pulmonaire**) à chaque contraction des ventricules. *La pression est différente car le ventricule gauche est plus musclé que le droit.* Cette différence est due à la fonction des deux artères : les artères pulmonaires ne doivent que atteindre les poumons, donc faire moins de distance (et rencontrent moins de résistance).
+
+Les **valvules** empêchent le retour du sang et maintiennent donc une circulation **unidirectionnelle** et évitent les *reflux entre compartiments*. Il en existe plusieurs :
+
+- Valvule **auriculoventriculaire** *tricuspide* : entre l'oreillette droite et le ventricule droit ; empêche le reflux du sang du ventricule droit vers l'oreillette droite.
+- Valvule **auriculoventriculaire** *bicuspide (mitrale)* : entre l'oreillette gauche et le ventricule gauche ; empêche le reflux du sang du ventricule gauche vers l'oreillette gauche.
+- Valvule **artérielle** *pulmonaire* : entre le ventricule droit et l'artère pulmonaire ; empêche le reflux du sang de l'artère pulmonaire vers le ventricule droit.
+- Valvule **artérielle** *aortique* : entre le ventricule gauche et l'aorte ; empêche le reflux du sang de l'aorte vers le ventricule gauche.
+
+> [-> Voir TP](#)
+
+Les cellules cardiaques musculaires sont des **myocytes cardiaques** . Elles sont en forme de X ou de Y (ramifiées) et sont striées, comme beaucoup de cellules musculaires. La myosine se connecte aux filaments d'actine pour raccourcir la cellule (contraction). 
+
+---
+
+> Vrac : actine & myosine : 2 protéines contractiles Disques intercalaires => pas lisse => meilleure adhérence des cellules entre elles, renforcée par les desmosomes Jonctions lacunaires (communicantes) : permettent la relation électrique entre les cellules => propagation du potentiel d'action cardiaque PAL (ou PAI) : potentiel d'action, déclenché par des synapses électriques, puis qui se propage d'une cellule à l'autre à travers les jonctions lacunaires.
+
+---
+
+Ces variations du potentiel global peuvent être observées par un **électrocardiogramme** (ECG). *Les bruits cardiaques correspondent alors à la fermeture des valvules* : ce sont les fermetures qui font du bruit, détectées au stéthoscope ou au phonocardiogramme, pas à l'ECG).
+
+**Comment fonctionnent ces ouvertures et fermetures, et donc, in fine, les battements ?** On peut les décomposer en deux phases :
+
+1. La **systole**, qui correspond à la *contraction du cœur*
+2. La **diastole**, qui correspond au *relâchement et remplissage du cœur*
+
+> [!tip] L'activité du cœur commence dès l'embryon !
+
+En moyenne, le cœur effectue **70 cycles par minute** (avec *1 cycle pour 0,84 s*).
+
+De ces deux phases, on distingue 5 étapes :
+
+1. **Systole auriculaire** : 0,1 s
+    - Les oreillettes se contractent et finissent de remplir les ventricules
+      **-> Volume en fin de diastole : 120 mL de sang**
+2. **Systole ventriculaire** : *contraction isovolumétrique* : 0,16 s
+    - Toutes les valvules sont fermées : le volume ne change pas, la pression monte
+    - Fermeture des VAV (valvules auriculo-ventriculaires) → 1er bruit du cœur
+    - Les muscles papillaires se contractent pour empêcher les valvules de se retourner sous la pression
+      **-> Empêche les reflux/retours**
+3. **Systole ventriculaire** : *éjection systolique*
+    - PV > PA (pression dans le ventricule supérieure à celle de l'artère) → ouverture des VA (valvules artérielles)
+      **→ le sang est éjecté dans l'aorte et l'artère pulmonaire**
+4. **Diastole** : *relâchement*
+    - Décontraction des muscles → baisse de la pression
+    - PV < PA → fermeture des VA (valvules artérielles) → 2e bruit du cœur
+      **→ Le volume reste le même**
+5. **Diastole** : *remplissage*
+    - Ouverture des VAV quand la pression du ventricule passe sous celle de l'oreillette
+    - Remplissage du ventricule par les oreillettes
+      **→ Cœur rempli à 80 %**
+
+On peut calculer (yaaay 🎉) le volume de sang distribué en une minute, appelé **débit cardiaque**, avec l'équation suivante :
+
+$$Q = FC \times VES \longrightarrow 70 \times 0{,}070 = 4{,}9\text{ L/min}$$
+
+avec **Q** le débit cardiaque, **FC** la fréquence cardiaque (battements/min) et **VES** le volume d'éjection systolique (≈ 70 mL = 0,070 L par battement).
