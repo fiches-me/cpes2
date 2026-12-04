@@ -208,6 +208,8 @@ Les **valvules** empêchent le retour du sang et maintiennent donc une circulati
 - Valvule **artérielle** *pulmonaire* : entre le ventricule droit et l'artère pulmonaire ; empêche le reflux du sang de l'artère pulmonaire vers le ventricule droit.
 - Valvule **artérielle** *aortique* : entre le ventricule gauche et l'aorte ; empêche le reflux du sang de l'aorte vers le ventricule gauche.
 
+![[Pasted image 20261204175406.png]]
+
 > [-> Voir TP](#)
 
 Les cellules cardiaques musculaires sont des **myocytes cardiaques** . Elles sont en forme de X ou de Y (ramifiées) et sont striées, comme beaucoup de cellules musculaires. La myosine se connecte aux filaments d'actine pour raccourcir la cellule (contraction). 
@@ -250,6 +252,8 @@ De ces deux phases, on distingue 5 étapes :
     - Ouverture des VAV quand la pression du ventricule passe sous celle de l'oreillette
     - Remplissage du ventricule par les oreillettes
       **→ Cœur rempli à 80 %**
+
+![[Pasted image 20261204175419.png]]
 
 On peut calculer (yaaay 🎉) le volume de sang distribué en une minute, appelé **débit cardiaque**, avec l'équation suivante :
 
