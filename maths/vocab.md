@@ -47,3 +47,11 @@ draft: true
 - expansion by minors
 - rule of Sarrus
 - adjugate matrix
+
+## Taylor Expansions
+
+- neighborhood of a
+- Taylor's Expansion of order n
+- Taylor Polynomial
+- remainder -> reste
+- 
