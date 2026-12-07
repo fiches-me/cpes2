@@ -5,6 +5,15 @@ draft: true
 
 # Vocab
 
+## Trigonometric & Hyperbolic functions
+
+- $\cos$ : cosine
+- $\sin$ : sine
+- $\tan$ : tangent
+- $\text{ch}$ : hyperbolic cosine
+- $\text{sh}$ : hyperbolic sine
+- $\text{th}$ : hyperbolic tangent
+
 ## Infinite Series
 
 - Sum → the sum for $k$ equals to $1$ up to $n$
