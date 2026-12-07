@@ -260,3 +260,73 @@ On peut calculer (yaaay 🎉) le volume de sang distribué en une minute, appel�
 $$Q = FC \times VES \longrightarrow 70 \times 0{,}070 = 4{,}9\text{ L/min}$$
 
 avec **Q** le débit cardiaque, **FC** la fréquence cardiaque (battements/min) et **VES** le volume d'éjection systolique (≈ 70 mL = 0,070 L par battement).
+
+### Blian
+
+La cœur est une pompe aspirante et foulante :
+
+- Aspirante : lors du relachement du coeur (**Diastole**), il y a aspiration du liquide
+- Foulante : lors de la contraction des ventricules (**Systole**), il y a création de pression donc rejet de volume.
+
+Donc, plus il y a de systole, plus il y a de pression. À l'inverse, si les muscles du coeur se fatiguent, alors la pression diminue. *D'ou le fait que la pression baisse avec l'age !*
+
+> [!info] 
+> La pression est reduite par la **RTP**, Résistance Périphérique Totale (résistance de l'ensemble des vaisseaux sanguins) et calculée de la façon suivante :
+>
+> $$\text{PAM} = \text{RPT} \times \text{Débit cardiaque}$$
+
+## Fonction automatique : l'activité électrique du cœur
+
+> [!TIP] Rappel : Les différences de potentiel
+> Toutes les cellules de l'organisme possèdent une **DDP**, *différence de potentiel*, qui est la *différence de charges électriques (et de concentration ionique) entre l'espace extracellulaire et intracellulaire.* **Cela résulte en une force électrique.**
+> 
+> Ces deux compartiments sont en **déséquilibre constant** (-70 mV au repos) et ce déséquilibre est activement maintenu par des pompes toujours actives (type $Na^+/K^+$ ATPase). Quelques termes : 
+> 
+> - Une augmentation s'appelle **dépolarisation**
+> - Une diminution s'appelle **repolarisation**
+> - Une diminution en dessous du niveau de repos s'appelle **hyperpolarisation**.
+
+Nous avons vu un premier type de cellule cardiaque, les **cardiomyocytes** (99 %). Elles sont capables de transmettre un signal électrique (induit par un changement de potentiel) entre elles grâce à **des jonctions gap** qui forment alors des **synapses électriques**.
+
+### Cellules cardiaques
+
+Mais il existe également un deuxième type de cellule (1 %), les cellules cardionectrices (issues du *tissu nodal*). Elles permettent de faire propager les signaux électriques de part et d'autre du cœur, mais peuvent également **générer leur propre signal électrique**. Elles possèdent moins de fibres contractiles, de nombreux canaux voltage-dépendants dans leur membrane et possèdent un diamètre légèrement plus grand. 
+
+L'aspect automatique nous est prouvé empiriquement par :
+- Le fœtus qui a des battements réguliers dès la 3e semaine de grossesse
+- Les personnes en état de mort cérébrale qui ont encore un battement 
+
+> [!info]- Battement constant
+> À ce jour, nous ne sommes pas capables de réparer les liaisons nerveuses, donc de permettre au corps de contrôler les battements du cœur lors d'une greffe.
+
+**Le complexe de ces deux cellules forme un syncytium fonctionnel** *(et non structurel comme des muscles par exemple)*
+
+Ainsi, chez un patient sain, chaque cycle cardiaque entraîne, sur un électrocardiographe (mesuré par un électrocardiogramme), des ondes (P pour la SA [Systole Auriculaire] & T pour la DV [Diastole Ventriculaire]) ainsi qu'un complexe d'ondes QRS pour la SV [Systole Ventriculaire].
+
+| ![[Pasted image 20261207192106.png]] | ![[Pasted image 20261207192359.png]] |
+| ------------------------------------ | ------------------------------------ |
+
+La dépolarisation du NSA (Nœud Synapsus Auriculaire) se déplace par les flèches rouges jusqu'au NA, où elle atteint ensuite le faisceau de His, pour arriver vers le bas du cœur et remonter par le réseau de Purkinje.
+
+### Potentiel Pacemaker
+
+On va s'intéresser à la dépolarisation automatique des cellules nodales.
+
+Les cellules nodales possèdent un potentiel spontané instable. Il n'y a pas vraiment de phase de repos. Les canaux voltage-dépendants de leur membrane s'ouvrent et se ferment, créant ainsi deux potentiels en 3 étapes : 
+
+1. **Dépolarisation lente** qu'on appelle potentiel pacemaker : le $Na^+$ entre lentement (courant $I_f$) tandis que la sortie de $K^+$ diminue progressivement (fermeture des canaux $K^+$), suivie d'une entrée transitoire de $Ca^{2+}$ (type T) vers -50 mV. Il y a donc une légère augmentation (positive).
+2. **Dépolarisation rapide** : 1re phase du potentiel d'action qui arrive à la DDP de -40 mV et s'arrête à +10 mV avec l'ouverture des canaux calcium (type L).
+3. **Repolarisation** : 2e phase du potentiel d'action, fermeture des canaux calcium, ouverture des canaux $K^+$.
+
+### Complexe excitation-contraction
+
+Le potentiel de repos des cardiomyocytes est de **-90 mV** (donc différent de celui des cellules nodales). Il dure **0,3 s** (*plutôt lent, un temps normal aurait correspondu à la cloche jaune ci-dessous*). Il est découpé en 3 phases :
+
+1. **Dépolarisation** rapide par le $Ca^{2+}$ avec l'ouverture de canaux voltage-dépendants $Na^+$
+2. **Repolarisation lente** avec ouverture des canaux $K^+$. Tant que le seuil de potentiel d'action n'atteint pas 0 mV, le $Ca^{2+}$ continue d'affluer et donc il y a **formation d'un plateau**
+3. **Repolarisation rapide** après fermeture des canaux $Ca^{2+}$.
+
+| ![[Pasted image 20261207191228.png]] | ![[Pasted image 20261207191249.png]] |
+| ------------------------------------ | ------------------------------------ |
+
+Cette période allongée permet de maintenir les cardiomyocytes contractés pendant que le message se diffuse à l'ensemble des cardiomyocytes du cœur, pour permettre une contraction unifiée.
