@@ -48,7 +48,7 @@ En coupe interne, on peut distinguer 3 types de couches :
 
 > [!INFO] Le média et l'adventice ne sont pas présent dans les capilaires
 
-| ![[Pasted image 20261117102537.png]] | ![[Pasted image 20261117102607.png]] |
+| ![[images/Pasted image 20261117102537.png]] | ![[images/Pasted image 20261117102607.png]] |
 | ------------------------------------ | ------------------------------------ |
 
 Les veines possèdent moins de média et les artères plus de collagène. 
@@ -73,7 +73,7 @@ Plus on avance dans le réseaux, plus la pression diminue pour atteindre celle s
 
 On a une nervation (présence de nerfs) sur **certaines cellules uniquement** liés par **quelques synapses** 
 
-| ![[Pasted image 20261117102648.png]] | Ici, les points représentent des [jonctions gap]().<br><br>Elles permettent de répandre la dépolarisation<br>créé par les synases. |
+| ![[images/Pasted image 20261117102648.png]] | Ici, les points représentent des [jonctions gap]().<br><br>Elles permettent de répandre la dépolarisation<br>créé par les synases. |
 | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
 
 #### Pression Artérielle
@@ -160,7 +160,7 @@ Il y a une multitude de types d'échanges dans les capilaires
 
 4. La **diapése** permet le transport de globule blanc (**macrophages**). Nécessite une *vasodilatation*. Voir [réaction inflammatoire].
 
-![[Pasted image 20261123144302.png]]
+![[images/Pasted image 20261123144302.png]]
 
 ### Veines
 
@@ -183,7 +183,7 @@ Le système veineux permet le retour du sang au cœur (**retour veineux**). Les 
 
 ## Schéma Bilan (1)
 
-![[Pasted image 20261123144711.png]]
+![[images/Pasted image 20261123144711.png]]
 
 ## Le cœur, une pompe automatique
 
@@ -197,7 +197,7 @@ Il y a 4 cavités, séparés en deux cotés droit et gauche. Chacune possède un
 
 Si le sang se mélange (trou dans l'inerventriculaire), l'enfant est hématosé 
 
-![[Pasted image 20261123153339.png]]
+![[images/Pasted image 20261123153339.png]]
 
 Le **Volume d'Éjection Systolique** (*VES*) correspond au volume de sang éjecté dans les artères reliées au cœur (**aorte** et **artère pulmonaire**) à chaque contraction des ventricules. *La pression est différente car le ventricule gauche est plus musclé que le droit.* Cette différence est due à la fonction des deux artères : les artères pulmonaires ne doivent que atteindre les poumons, donc faire moins de distance (et rencontrent moins de résistance).
 
@@ -208,7 +208,7 @@ Les **valvules** empêchent le retour du sang et maintiennent donc une circulati
 - Valvule **artérielle** *pulmonaire* : entre le ventricule droit et l'artère pulmonaire ; empêche le reflux du sang de l'artère pulmonaire vers le ventricule droit.
 - Valvule **artérielle** *aortique* : entre le ventricule gauche et l'aorte ; empêche le reflux du sang de l'aorte vers le ventricule gauche.
 
-![[Pasted image 20261204175406.png]]
+![[images/Pasted image 20261204175406.png]]
 
 > [-> Voir TP](#)
 
@@ -253,7 +253,9 @@ De ces deux phases, on distingue 5 étapes :
     - Remplissage du ventricule par les oreillettes
       **→ Cœur rempli à 80 %**
 
-![[Pasted image 20261204175419.png]]
+*Les oreilletes ne s'arrêtent jamais de se remplir vraiment*
+
+![[images/Pasted image 20261204175419.png]]
 
 On peut calculer (yaaay 🎉) le volume de sang distribué en une minute, appelé **débit cardiaque**, avec l'équation suivante :
 
@@ -290,7 +292,7 @@ Nous avons vu un premier type de cellule cardiaque, les **cardiomyocytes** (99 %
 
 ### Cellules cardiaques
 
-Mais il existe également un deuxième type de cellule (1 %), les cellules cardionectrices (issues du *tissu nodal*). Elles permettent de faire propager les signaux électriques de part et d'autre du cœur, mais peuvent également **générer leur propre signal électrique**. Elles possèdent moins de fibres contractiles, de nombreux canaux voltage-dépendants dans leur membrane et possèdent un diamètre légèrement plus grand. 
+Mais il existe également un deuxième type de cellule (1 %), les cellules **cardionectrices** (issues du *tissu nodal*). Elles permettent de faire propager les signaux électriques de part et d'autre du cœur, mais peuvent également **générer leur propre signal électrique**. Elles possèdent moins de fibres contractiles, de nombreux canaux voltage-dépendants dans leur membrane et possèdent un diamètre légèrement plus grand. 
 
 L'aspect automatique nous est prouvé empiriquement par :
 - Le fœtus qui a des battements réguliers dès la 3e semaine de grossesse
@@ -303,18 +305,20 @@ L'aspect automatique nous est prouvé empiriquement par :
 
 Ainsi, chez un patient sain, chaque cycle cardiaque entraîne, sur un électrocardiographe (mesuré par un électrocardiogramme), des ondes (P pour la SA [Systole Auriculaire] & T pour la DV [Diastole Ventriculaire]) ainsi qu'un complexe d'ondes QRS pour la SV [Systole Ventriculaire].
 
-| ![[Pasted image 20261207192106.png]] | ![[Pasted image 20261207192359.png]] |
+| ![[images/Pasted image 20261207192106.png]] | ![[images/Pasted image 20261207192359.png]] |
 | ------------------------------------ | ------------------------------------ |
+
+> Déplacement de l'onde de dépolarisation à travers le cœur 
 
 La dépolarisation du NSA (Nœud Synapsus Auriculaire) se déplace par les flèches rouges jusqu'au NA, où elle atteint ensuite le faisceau de His, pour arriver vers le bas du cœur et remonter par le réseau de Purkinje.
 
 ### Potentiel Pacemaker
 
-On va s'intéresser à la dépolarisation automatique des cellules nodales.
+On va s'intéresser à la dépolarisation automatique des cellules nodales. **C'est la seule cellule capable de créer "automatiquement" un potentiel.**
 
 Les cellules nodales possèdent un potentiel spontané instable. Il n'y a pas vraiment de phase de repos. Les canaux voltage-dépendants de leur membrane s'ouvrent et se ferment, créant ainsi deux potentiels en 3 étapes : 
 
-1. **Dépolarisation lente** qu'on appelle potentiel pacemaker : le $Na^+$ entre lentement (courant $I_f$) tandis que la sortie de $K^+$ diminue progressivement (fermeture des canaux $K^+$), suivie d'une entrée transitoire de $Ca^{2+}$ (type T) vers -50 mV. Il y a donc une légère augmentation (positive).
+1. **Dépolarisation lente** qu'on appelle potentiel pacemaker : le $Na^+$ entre lentement (courant funny ou queere) tandis que la sortie de $K^+$ diminue progressivement. *Ce canal laisse les deux rentrer, d'ou le funny.*
 2. **Dépolarisation rapide** : 1re phase du potentiel d'action qui arrive à la DDP de -40 mV et s'arrête à +10 mV avec l'ouverture des canaux calcium (type L).
 3. **Repolarisation** : 2e phase du potentiel d'action, fermeture des canaux calcium, ouverture des canaux $K^+$.
 
@@ -326,7 +330,60 @@ Le potentiel de repos des cardiomyocytes est de **-90 mV** (donc différent de c
 2. **Repolarisation lente** avec ouverture des canaux $K^+$. Tant que le seuil de potentiel d'action n'atteint pas 0 mV, le $Ca^{2+}$ continue d'affluer et donc il y a **formation d'un plateau**
 3. **Repolarisation rapide** après fermeture des canaux $Ca^{2+}$.
 
-| ![[Pasted image 20261207191228.png]] | ![[Pasted image 20261207191249.png]] |
+| ![[images/Pasted image 20261207191228.png]] | ![[images/Pasted image 20261207191249.png]] |
 | ------------------------------------ | ------------------------------------ |
 
+**Potentiel d'Action Cardiaque.**
+
 Cette période allongée permet de maintenir les cardiomyocytes contractés pendant que le message se diffuse à l'ensemble des cardiomyocytes du cœur, pour permettre une contraction unifiée.
+
+| ![[images/Pasted image 20261214141828.png]] | < schema à mieux expliquer ><br>troponine -> les têtes de miosines ne peuvent pas se fixer sur l'actine<br>le calcium se fixe le la troponine pour libérer les sites d'actions ()<br>calcium = contraction. Il faut donc <br>réabosrber le calcium pour décontracter <br>*→ replolarisation*<br><br>**Periode refractaire absolue** : pendant que la cellule est fournie en calcium,<br>elle ne peux pas être de nouveau excitable (car déjà du calcium ?)<br>*→ il y a donc une période max, on ne peut pas aller trop plus vite.* |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+==----------------------------------------------------------------------------------------==
+
+## Automatisme modulable par signaux nerveux, hormonaux...
+
+Lors d'un effort, le coeur bat plus vite pour fournir plus d'oxygène aux muscles. *Il y a donc une adaptabilité, certe limitée mais existante.* Il existe plusieurs méthodes d’autocontrôle : 
+
+### Volume sanguin
+
+Le myocarde se contracte d'avantages à mesure qu'il se remplis : plus de sang en input signifie donc plus de sang en output.
+
+![[images/Pasted image 20261208102611.png]]
+
+Dans le cœur, les cardiomyocites sont sous plus de pressions, donc les filaments des cellules sont davantage éloignés, donc la contraction est plus importante (**Loi de Starling** *et pas starlink*).
+
+### Contrôle Nerveux
+
+Les NSA et NA sont excités par des [[../definitions#Cellules nerveuses|Cellules nerveuses]]. Il s'effectue par le système [[../definitions#Système Nerveux Autonome|sympathique et parasympathique]]. *C'est donc un mécanisme autonome.*
+
+- Le système sympathique inèrvent? l'ensemble du tissu nodal et les cardiomyocardes par noradrénaline (neurohormone, même structure que l'hormone) sur le 
+- Le système parasympathique libère le neurotrasmetteur Asétycoline qui agie sur le mescarinique
+
+![[images/Pasted image 20261208103218.png]]
+
+| Chronotrope Positif                                                                                                | Chronotrope Négatif                                                                                                                                         |
+| ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[images/Pasted image 20261208104341.png]]                                                                        | ![[images/Pasted image 20261208104348.png]]                                                                                                                 |
+| La stimulation parasympathique fais **augementer la durée** du potentiel pacemaker, diminue la fréquence cardiaque | La stimulation parasympathique fais diminuer la durée du potentiel pacemaker. Augmente la fréquence cardiaque et la pression (volume d'ejection systémique) |
+
+**→ Ces stimulations ont un *effet cardiomodérateur*.** *On observe la diminution/augmentation de durée du potentiel pacemaker avec le schéma f.45 :
+
+| Fig. 45                                     | Fig. 46                                     |
+| ------------------------------------------- | ------------------------------------------- |
+| ![[images/Pasted image 20261208105020.png]] | ![[images/Pasted image 20261208105335.png]] |
+
+Sur la figure 46, la partie de gauche correspond au système sympathique et la partie droite parasypathique. Au départ, les deux récepteurs (**fente synaptiques**) reçoivent un neurotransmetteur. Ils transforment un signal extracellulaire en intracellulaire (transduction). Souvent, il s'effectue avec un second messager intracellulaire (AMPc dérivé du glucide, voir après).
+
+Une protéine G (protéine membranaire) dans les deux cas vont fixer un GTP qui vont agir sur une Adényclates cyclasse (enzyme qui canalise la réaction de la création de **AMP***c* pour cyclique). C'est après que, en fonction de sympathique/parasympathique des effets différents seront produits (à reformuler):
+
+- **Sympathique** : augementation des AMPc → ouverture cannaux Na+ → Vitesse de dépolarisation augementée → dépolatisation plus rapide → Fréquence cardiaque augementée
+- **Parasympathique** : diminution des AMPc → ouverture cannaux Na+ *ET ouverture cannaux K+ sortie* → Vitesse de dépolarisation augementée → dépolatisation plus lente → Fréquence cardiaque augementée
+
+Pour le système parasympatique, un manque d'Asétycoline (raison à écrire ici) entraine un arret de la réaction et donc le niveau de dépolarisation revient à la normale.
+Tant qu'il y en a de présent, l'effect continue.
+
+> Protéine inhibitrice activatrice
+
+> [!TIP] Hormonal et neuronal libèrent tout les deux les mêmes hormones, adrénaline et neuroadrénaline

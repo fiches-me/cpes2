@@ -1,5 +1,6 @@
 ---
 title: 📚 Définitions
+order: 0
 ---
 
 # 📚 Définitions
@@ -40,3 +41,14 @@ $C_6H_{12}O_6$
 ## Éléctrocyte
 
 …
+
+## Système Nerveux Autonome 
+
+Le **système nerveux autonome** (*SNA*) régule les fonctions involontaires : [[A4/ch3#Contrôle Nerveux|rythme cardiaque]], respiration, digestion, température, sécrétions hormonales. Il comprend deux branches complémentaires :
+
+- **Sympathique** : accélérateur, intervient dans les situations 
+- **Parasympathique** : frein, intervient dans les situations lentes, "chill" (repos, digestions...)
+
+## Cellules nerveuses
+
+Composés d'un corps cellulaire, un axone et un boutton synaptique.
