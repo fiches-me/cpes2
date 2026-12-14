@@ -363,10 +363,10 @@ Les NSA et NA sont excités par des [[../definitions#Cellules nerveuses|Cellules
 
 ![[images/Pasted image 20261208103218.png]]
 
-| Chronotrope Positif                                                                                                | Chronotrope Négatif                                                                                                                                         |
-| ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![[images/Pasted image 20261208104341.png]]                                                                        | ![[images/Pasted image 20261208104348.png]]                                                                                                                 |
-| La stimulation parasympathique fais **augementer la durée** du potentiel pacemaker, diminue la fréquence cardiaque | La stimulation parasympathique fais diminuer la durée du potentiel pacemaker. Augmente la fréquence cardiaque et la pression (volume d'ejection systémique) |
+| Chronotrope Positif                                                                                                                                                                  | Chronotrope Négatif                                                                                                                                         |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![[Pasted image 20261214143835.png]]                                                                                                                                                 | ![[Pasted image 20261214143844.png]]                                                                                                                        |
+| La stimulation parasympathique fais **augementer la durée** du potentiel pacemaker, diminue la fréquence cardiaque                                                                 . | La stimulation parasympathique fais diminuer la durée du potentiel pacemaker. Augmente la fréquence cardiaque et la pression (volume d'ejection systémique) |
 
 **→ Ces stimulations ont un *effet cardiomodérateur*.** *On observe la diminution/augmentation de durée du potentiel pacemaker avec le schéma f.45 :
 
@@ -379,11 +379,8 @@ Sur la figure 46, la partie de gauche correspond au système sympathique et la p
 Une protéine G (protéine membranaire) dans les deux cas vont fixer un GTP qui vont agir sur une Adényclates cyclasse (enzyme qui canalise la réaction de la création de **AMP***c* pour cyclique). C'est après que, en fonction de sympathique/parasympathique des effets différents seront produits (à reformuler):
 
 - **Sympathique** : augementation des AMPc → ouverture cannaux Na+ → Vitesse de dépolarisation augementée → dépolatisation plus rapide → Fréquence cardiaque augementée
-- **Parasympathique** : diminution des AMPc → ouverture cannaux Na+ *ET ouverture cannaux K+ sortie* → Vitesse de dépolarisation augementée → dépolatisation plus lente → Fréquence cardiaque augementée
+- **Parasympathique** : diminution des AMPc → ouverture cannaux K+ sortie  → Vitesse de dépolarisation augementée → dépolatisation plus lente → Fréquence cardiaque diminuée
 
-Pour le système parasympatique, un manque d'Asétycoline (raison à écrire ici) entraine un arret de la réaction et donc le niveau de dépolarisation revient à la normale.
-Tant qu'il y en a de présent, l'effect continue.
-
-> Protéine inhibitrice activatrice
+Même en absence de stimulation nerveuse, tant qu'il y a de l'Acétycoline dans la fente, alors l'effet continue. Soit elle est détruite par des enzymes, 
 
 > [!TIP] Hormonal et neuronal libèrent tout les deux les mêmes hormones, adrénaline et neuroadrénaline
