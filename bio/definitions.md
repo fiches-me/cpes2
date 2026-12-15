@@ -52,3 +52,26 @@ Le **système nerveux autonome** (*SNA*) régule les fonctions involontaires : [
 ## Cellules nerveuses
 
 Composés d'un corps cellulaire, un axone et un boutton synaptique.
+
+## Jonctions Gap
+
+> Voir fiches CPES : [lien manquant]
+
+# Coeur
+
+## Vasomotricité
+
+3 Rétrocontorles existants :
+
+1. Nerveux, rapide
+2. Hormonal, plus lent
+3. Local, autorégulation via **↘ $O_2$**/**↗ $CO_2$**/**↘ pH**/**↗ Lactate**
+
+## Vasodilatation
+
+Dilatation des artères/vaisseaux sanguins. 
+- **→ Vasocompression** :
+
+## Compliance
+
+Limite de déformabilié (des vaisseaux sanguins) 

@@ -13,7 +13,7 @@ On a vu que le système artèrient est clos et qu'il ne communique pas directeme
 
 Le système cardiovasculaire est l'ensemble des organes qui participent à la circulation du sang, *et le sang lui même*.
 
-L'ensemble des vaisseaux sanguins, conduits de taille variables ou s'effectuent els échanges de matière avec le tissue, en font partie.
+L'ensemble des vaisseaux sanguins, conduits de taille variables ou s'effectuent les échanges de matière avec le tissue en font partie.
 
 Le cœur est un organe formé d'un muscle creus, appelé **myocarde**, et dont le role est de propulser le sang dans les vaisseaux. *Nous avons vu, par exemple, que le système lymphatique n'est pas mis en mouvement car aucune pompes.*
 
@@ -28,9 +28,9 @@ On va faire une distinction entre deux vaisseaux :
 - Artère : du cœur vers les organes
 - Veines : des organes vers le cœur
 
-< image >
+![[images/Pasted image 20261214152446.png]]
 
-La circulation pulmonaire et la circulation systémiques sont en série (on passe par l'un puis par l'autre et on recommence). Cependant, la circulation systémique est *en dérivation* : une grande aorte se subdivise pour atteindre tout les organes. Les vaisseaux parallèles se relient ensuite pour former une veine caves qui arrive au cœur (Rappel : [[ch1#Détour sur la Lymphe|Connection avec la lyphe]])
+La circulation pulmonaire et la circulation systémiques sont ensemble en série (on passe par l'un puis par l'autre et on recommence). Cependant, la circulation systémique est *en dérivation* : une grande aorte se subdivise pour atteindre tout les organes. Les vaisseaux parallèles se relient ensuite pour former une veine caves qui arrive au cœur (Rappel : [[ch1#Détour sur la Lymphe|Connection avec la lyphe]])
 
 ### Les Vaisseaux Sanguins
 
@@ -38,20 +38,18 @@ La relation d'ordre entre les différents vaisseaux est le suivant :
 
 $$\text{Artères} > \text{Veine} > \text{Capilaire}$$
 
-Elle fonctionne à la fois sur leur taille et sur leur proximité avec le coeur : les artères (dont la plus grande Aorte) partent du coeur, les veines reviennent. 
+Elle fonctionne à la fois sur leur taille et sur leur proximité avec le coeur : les artères (dont la plus grande Aorte) partent du coeur, les veines en reviennent. 
 
 En coupe interne, on peut distinguer 3 types de couches :
 
 1. **L'intima** (au centre) dans lequel on trouve de l'**endothélium uni-stratifié** (les cellules en contact avec la lumière, l’intérieur du vaisseau) qui repose sur une **lame basale**. *On peut également trouver du tissu conjonctif dans certaines grosses veines.*
 2. **Le média** (en rouge) qui contient une proportion variable de fibres élastiques (**élastines**) et des muscles lisses striés squelettiques (muscles unicellulaire). *Les contractions des muscles sont possibles dans tout les sens.*
-3. **L'Adventice** (l'autre en jaune) riche en collagène, pour résister (*plus ou moins*) à la déformation.
+3. **L'Adventice** (l'autre en jaune) riche en collagène, pour résister (*plus ou moins*) à la déformation (*et donc à la pression, voir plus bas*).
 
 > [!INFO] Le média et l'adventice ne sont pas présent dans les capilaires
 
 | ![[images/Pasted image 20261117102537.png]] | ![[images/Pasted image 20261117102607.png]] |
 | ------------------------------------ | ------------------------------------ |
-
-Les veines possèdent moins de média et les artères plus de collagène. 
 
 84% du sang est présent dans les vaisseaux (8 dans le coeur, 8 dans les poumons). L'essentiel du volume sanguin se trouve dans les veines. **C'est les réservoirs du volume sanguins**.
 
@@ -61,9 +59,9 @@ Enfin, la pression diminue à mesure que l'on s'éloigne du sang. Dans les artè
 
 ### Artères
 
-Si on considère les artères : elles sont élastiques et donc, comme vu en haut, peuvent subir de hautes pressions. La richesse en cellule musculaires lisse dans le média permet d’augmenter la **vasomotricité**, donc changer le diamètre. On trouve donc un tissu conjonctif riche en élastine, et une adventice **riche en collagène** pour *rétro-contrôle de l'état étiré* (et *éviter la rupture des vaisseaux*).
+Si on considère les artères : elles sont élastiques et donc, comme vu en haut, peuvent subir de hautes pressions. La richesse en cellule musculaires lisse dans le média permet d’augmenter la [[../definitions#Vasomotricité|Vasomotricité]], donc changer le diamètre. On trouve donc un tissu conjonctif riche en élastine, et une adventice **riche en collagène** pour *rétro-contrôle de l'état étiré* (et *éviter la rupture des vaisseaux*).
 
-*→ C'est un phénomène spontanée*. **Compliance**.
+*→ C'est un phénomène spontanée*. [[../definitions#Compliance|Compliance]]
 → Réduire diamètre → augmente la résistance → plus de sang, vite.
 
 Plus on avance dans le réseaux, plus la pression diminue pour atteindre celle supportable par les capillaires.
@@ -71,10 +69,10 @@ Plus on avance dans le réseaux, plus la pression diminue pour atteindre celle s
 > [!TIP]- Pourquoi supprimer cette pression ?
 > Cette grande pression permet d'*iriguer l'ensemble des capilaires (beaucoup)*, d'*éviter trop de batements* (économie d'énergie) et *combattre la gravité*.
 
-On a une nervation (présence de nerfs) sur **certaines cellules uniquement** liés par **quelques synapses** 
+On a une nervation (présence de nerfs) sur **certaines cellules uniquement** liés par **quelques synapses**. *⚠️ À ne pas confondre avec les cellules cardiaques !*
 
-| ![[images/Pasted image 20261117102648.png]] | Ici, les points représentent des [jonctions gap]().<br><br>Elles permettent de répandre la dépolarisation<br>créé par les synases. |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| ![[images/Pasted image 20261117102648.png]] | Ici, les points représentent des [[../definitions#Jonctions Gap\|Jonctions Gap]].<br><br>Elles permettent de répandre la dépolarisation<br>créé par les synapses. |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 #### Pression Artérielle
 
@@ -82,13 +80,13 @@ Le coeur offre une pression maximum, appelée **pression systolique** (*PS*), au
 
 Comme la paroi des artères est élastique, elle peut s'élargir pour diminuer la presser.
 
-Le *débit sanguin* au repos est de **5L/Minute**. Donc, en une minute, ==le sang fait un tour complet==. Une loi modélise le mécanisme débit <-> pression :
+Le *débit sanguin* au repos est de **5L/Minute**. Donc, en une minute, ==le sang fait un tour complet==. Une loi modélise le mécanisme débit ←→ pression :
 
-$$D = \frac{\Delta P}R$$
+$$D_{\text{ébit}} = \frac{\Delta P_{\text{ression}}}{R_{\text{esistance}}}$$
 
 Avec $D$ le débit, $P$ la pression et $R$ la resistance à l'écoulement, *par exemple les frottements*. 
 
-> [!NOTE]-
+> [!NOTE]- Note : Calcul de la resistance
 > Pour calculer la résistance, on doit également prendre en compte la longueur, le rayon des vaisseaux et la viscosité du sang.
 > 
 > - La viscosité $\mu$ dépend de l'hydratation 
@@ -100,7 +98,7 @@ Avec $D$ le débit, $P$ la pression et $R$ la resistance à l'écoulement, *par 
 
 ### Rétrocontrôle de la vasomotricité
 
-Il existe **3 niveaux de contrôle** de la vasomotricité :
+Il existe **3 niveaux de contrôle** de la [[../definitions#Vasomotricité|Vasomotricité]] :
 
 1. **Nerveux (rapide) :**
    - Contrôlé par le système nerveux **orthosympathique** (autonome).
@@ -146,9 +144,7 @@ Quelques points importants :
 Il y a une multitude de types d'échanges dans les capilaires
 
 1. La **Diffusion**, le plus simple mais le moins efficace ([Loi de Fick](https://fiches.funa.dev/cpes1/bio/A4/ch1/g2#echanges-gazeux-par-diffusion))
-
 2. La **Transytose** est une mode de transport à travers la cellule. *Bidirectionel, plasma ↔ liquide interstitiel.* Necessite **exocytose** et **endocytose**
-
 3. La **Transmudation**: courrant d'eau et de soluté à travers les fentes & ports capillaires 
 
 	Ces transports s'effectuent selon un **gradient de pressions** qui s'équilibre entre deux forces : la *pression* **hydrostatique** et la *pression* **oncotique** :
@@ -168,7 +164,9 @@ Les veines possèdent peu de cellules musculaires lisses dans leur média, donc 
 
 Les veines sont des reservoirs de **volume**/**capacitif** : c'est cette compliance qui le permet. 70% à 80% du volume total (à vérifier 🤔)
 
-L’adventice est riche en collagène : il y a une limite à la déformabilité (la coùpliance).
+L’adventice est riche en collagène : il y a une limite à la déformabilité (la [[../definitions#Compliance|Compliance]]).
+
+#### Valvules
 
 Les veines possèdent des **valvules** qui séparent les veines en petit morceau. Elles permettent de maintenir un certain volume de sang dans chaque petit morceau, ce qui permet de maintenir une certaine pression (*éviter que les vaisseaux sanguins s'écrasent*)
 
@@ -177,7 +175,7 @@ Le système veineux permet le retour du sang au cœur (**retour veineux**). Les 
 - **Pression veineuse** : les quelques mercures de pression (~15) permettent déjà un léger déplacement
 - **Pompe musculaire squelettique** : les cellules musculaires lisses autour peuvent aussi aider au déplacement. la contraction des muscles environnante attire vers le haut, mais les valvule bloquent vers le bas.
 - **Pompe respiratoire** : l'abaissement du diaphragme diminue la pression veineuse dans le thorax et augmente la pression veineuse dans l'abdomen.  
-- **Pompe artérielle** : la pression des artères à proximité des veines entraîne une vasodilatation exerce une vasocompression 
+- **Pompe artérielle** : la pression des artères à proximité des veines entraîne une vasodilatation exerce une [[../definitions#Vasodilatation|Vasocompression]] 
 
 → Ces moteurs sont nécessaire pour permettre à ces quantités énormes de sang (toujours 70-80) de se déplacer jusqu'au coeur.
 
@@ -365,7 +363,7 @@ Les NSA et NA sont excités par des [[../definitions#Cellules nerveuses|Cellules
 
 | Chronotrope Positif                                                                                                                                                                  | Chronotrope Négatif                                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![[Pasted image 20261214143835.png]]                                                                                                                                                 | ![[Pasted image 20261214143844.png]]                                                                                                                        |
+| ![[images/Pasted image 20261214143835.png]]                                                                                                                                                 | ![[images/Pasted image 20261214143844.png]]                                                                                                                        |
 | La stimulation parasympathique fais **augementer la durée** du potentiel pacemaker, diminue la fréquence cardiaque                                                                 . | La stimulation parasympathique fais diminuer la durée du potentiel pacemaker. Augmente la fréquence cardiaque et la pression (volume d'ejection systémique) |
 
 **→ Ces stimulations ont un *effet cardiomodérateur*.** *On observe la diminution/augmentation de durée du potentiel pacemaker avec le schéma f.45 :
@@ -383,4 +381,19 @@ Une protéine G (protéine membranaire) dans les deux cas vont fixer un GTP qui 
 
 Même en absence de stimulation nerveuse, tant qu'il y a de l'Acétycoline dans la fente, alors l'effet continue. Soit elle est détruite par des enzymes, 
 
+==🔴--------------------------------------------------------------------------------------------==
+
 > [!TIP] Hormonal et neuronal libèrent tout les deux les mêmes hormones, adrénaline et neuroadrénaline
+
+![[images/Pasted image 20261214144407.png]]
+
+Pour le controle hormonal, des glandes médullosurénales vont libérer dans le sang l'adrélanine. 
+
+> La forme du recepteur doit être complémentaire que celle de l'hormone. Donc pour l'adrénaline c'est $\beta$. Chronotrope et ionotrope positif. Augementation Fréquence cardiaque + ejection sistodique 
+
+Applications médicales :
+- So la FC est trop importante, trop de pression arterielle/diastolique → épuisement cardiaque rapide
+  → Pillule Acétile-Coxxx
+  → $\beta$-blocker, bloquent les récepteurs $\beta$ du coeur. 
+
+## Schéma Bilan (2)
