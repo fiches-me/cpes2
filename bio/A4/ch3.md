@@ -144,7 +144,7 @@ Quelques points importants :
 Il y a une multitude de types d'échanges dans les capilaires
 
 1. La **Diffusion**, le plus simple mais le moins efficace ([Loi de Fick](https://fiches.funa.dev/cpes1/bio/A4/ch1/g2#echanges-gazeux-par-diffusion))
-2. La **Transytose** est une mode de transport à travers la cellule. *Bidirectionel, plasma ↔ liquide interstitiel.* Necessite **exocytose** et **endocytose**
+2. La **Transytose** est une mode de transport à travers la cellule. *Bidirectionel, plasma ↔ liquide interstitiel.* Nécessite **exocytose** et **endocytose**
 3. La **Transmudation**: courrant d'eau et de soluté à travers les fentes & ports capillaires 
 
 	Ces transports s'effectuent selon un **gradient de pressions** qui s'équilibre entre deux forces : la *pression* **hydrostatique** et la *pression* **oncotique** :
