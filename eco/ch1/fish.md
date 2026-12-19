@@ -11,6 +11,7 @@ title: 🐟 Fish Mi-S1 Éco
 
 #### Premiers éléments de définition
 
+C'est quoi une entreprise ?
 - **unités légales de décision autonomes**
 - **profit** (pas forcément maximisé)
 - **production marchande**

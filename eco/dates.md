@@ -1,3 +1,8 @@
+---
+title: Dates (CH2)
+draft: true
+---
+
 - XIX: Jérôme Adolphe Blanque
 - 1905: Max Weber, L'éthique protestante et l'esprit du capitalisme
 - Harrod

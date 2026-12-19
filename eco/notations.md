@@ -1,10 +1,10 @@
 ---
 title: ✒️ Notations
-draft: false
+draft: true
 tags:
   - eco
   - définitions
-order: 1
+order: 999
 ---
 
 # Notations
