@@ -24,20 +24,20 @@ C'est quoi une entreprise ?
 | Entreprises de Taille Intermédiaire (ETI)                       |                                                         |
 | Grandes Entreprises (GE)                                         | Large entreprises                                       |
 
-#### L’entrepreneur capitaliste
-
-> Jacques Turgot
-
-- Chef de famille (patriarcat)
-- Sous sous
-
-À partir de l'âge de la métallurgie, il faut réunir plus de capital (famille + famille). On crée alors de nouveaux statuts légaux :
+Cette structure n'a pas toujours exité. À partir de l'âge de la métallurgie, il faut réunir plus de capital (famille + famille). On crée alors de nouveaux statuts légaux :
 
 - Les **SNC** (Sociétés en Nom Collectif) : des entrepreneurs capitalistes s'associent pour avoir plus de capital (unir des familles autrement que par le mariage)
 - Les **SC** (Sociétés en Commandite) : équivalent des SNC, mais possèdent une *identité juridique*. **Introduction des liquidations judiciaires.**
 - Les **SA** (Sociétés Anonymes) : équivalent des SNC, mais des personnes étrangères à l'entreprise peuvent investir dedans. *On peut alors découper le capital en actions.*
   → *En anglais : Public Limited Company*
 - Les **SARL** (Sociétés à Responsabilité Limitée) : certains investisseurs sont à l’intérieur de l'entreprise. *Entre-deux entre SA et SNC.* Arrive en France en 1925.
+
+#### L’entrepreneur capitaliste
+
+> Jacques Turgot
+
+- Chef de famille (patriarcat)
+- Possède du **capital** et **finance** → *d'ou le capitaliste*
 
 #### L’entrepreneur innovateur/**schumpétérien**
 
@@ -85,9 +85,9 @@ flowchart TB
     T2 --> P21["Activité/Produit 1"]
     T2 --> P22["Activité/Produit 2"]
     
-    classDef director fill:#eef2ff,stroke:#818cf8,stroke-width:2px
-    classDef team fill:#f0fdfa,stroke:#2dd4bf,stroke-width:2px
-    classDef person fill:#f5f3ff,stroke:#a78bfa
+    classDef director stroke:#818cf8,stroke-width:2px
+    classDef team stroke:#2dd4bf,stroke-width:2px
+    classDef person stroke:#a78bfa
 
     class D director
     class T1,T2,T3,T4 team
@@ -113,10 +113,10 @@ flowchart LR
     T3 --> P3["..."]
     T4 --> P4["..."]
     
-    classDef director fill:#eef2ff,stroke:#818cf8,stroke-width:2px
-    classDef team fill:#f0fdfa,stroke:#2dd4bf,stroke-width:2px
-    classDef person fill:#f5f3ff,stroke:#a78bfa
-    classDef manager fill:#f5f3ff,stroke:#ff5555
+    classDef director stroke:#818cf8,stroke-width:2px
+    classDef team stroke:#2dd4bf,stroke-width:2px
+    classDef person stroke:#a78bfa
+    classDef manager stroke:#ff5555
 
     class D director
     class M manager
@@ -182,8 +182,7 @@ Entreprises en bourses
 
 ##### La justification économique du recours aux modes de financement externes
 
-- 
-- +rapide que les banques, car moins d'informations à avoir/demander (une banque ne prête pas à n'importe qui)
+- - rapide que les banques, car moins d'informations à avoir/demander (une banque ne prête pas à n'importe qui)
 - défaut : pas d'info = freerider. Bulles de spéculations.
 
 ##### Quel mode de financement pour quelle structure de l’économie ?
@@ -308,10 +307,51 @@ Cela vient donc combattre la théorie de l'agence et propose donc des mécanisme
 
 La santé de l'entreprise ne devrait pas uniquement être financière, mais aussi environnementale/sociétale.
 
-## TD #1
+## 📅 Chronologie historique & économique (Chapitre 1)
 
-> Voir fiche TD1
+> [!abstract] Vue d'ensemble
+> Évolution des structures juridiques, des modes de financement et de la gouvernance des entreprises, du capitalisme familial au capitalisme financiarisé.
 
-## TD #2
+### XIXe siècle : Révolution industrielle & essor du financement externe
 
-> Voir notes d'oral.
+- **1850** : ~100 entreprises cotées à la Bourse de Londres.
+- **Fin XIXe siècle** : Arrivée tardive des **banques mixtes** (ou banques d'affaires) en France pour financer l'industrie.
+- **1900** : ~1 100 entreprises cotées à la Bourse de Paris.
+
+### Début XXe siècle – 1945 : Rationalisation, crise et naissance du capitalisme managérial
+
+- ⭐ **==Début XXe siècle (1908–1911)==** : ==Essor du **taylorisme** (OST) et du **fordisme** (travail à la chaîne, Ford T)==.
+- **1925** : Création du statut de **SARL** (Société à Responsabilité Limitée) en France.
+- **1929** : Krach boursier et grande crise économique.
+- **==1932==** : ==Publication de *The Modern Corporation and Private Property* par **Adolf Berle & Gardiner Means**== (théorisation de la séparation entre propriété et gestion).
+- **==1933==** : ==Lancement du **New Deal** aux États-Unis (Roosevelt)== et ==vote du **Glass-Steagall Act**== (séparation stricte entre banques de dépôt et banques d'investissement).
+- ⭐ **==1937==** : ==Publication de *The Nature of the Firm* par **Ronald Coase**== (concept de **coûts de transaction** et arbitrage *make or buy*).
+- **1939–1945** : Seconde Guerre mondiale (influence majeure de l'économie de guerre sur l'organisation industrielle).
+
+### 1945 – 1973 : Les Trente Glorieuses & l'apogée du modèle managérial
+
+- **1947** : Signature du **GATT** (*General Agreement on Tariffs and Trade*) pour libéraliser le commerce mondial.
+- **==Années 1950==** : ==Développement du **toyotisme** (système de production de Toyota / règle des 5 zéros)== au Japon.
+- ⭐ **1953** : Éviction de la famille fondatrice (Delorme) de la direction d'**Air Liquide** (*illustration du passage du capitalisme familial au capitalisme managérial*).
+- **1957** : Traité de Rome créant la **CEE** (Communauté Économique Européenne).
+- **==1966–1967==** : **Réformes Debré-Haberer** en France (assouplissement de la séparation entre banques de dépôt et banques d'affaires, début de la libéralisation bancaire).
+
+---
+
+### Années 1970 – 1990 : Crises, tournant néolibéral et financiarisation
+
+- **1973** : **Premier choc pétrolier** lié à la guerre israélo-arabe (guerre du Kippour / du Ramadan) → fin des Trente Glorieuses.
+- **==1976==** : ==Formalisation de la **théorie de l'agence** par **Michael Jensen & William Meckling**== (conflits d'intérêts entre actionnaires et managers).
+- **1977** : Publication de *The Visible Hand* par **Alfred Chandler** (rôle central des managers et de la structure multidivisionnelle).
+- **1979** : **Deuxième choc pétrolier** provoqué par la Révolution iranienne.
+- **==1979–1980==** : Arrivée au pouvoir de **Margaret Thatcher** ==(1979, UK)== et **Ronald Reagan** (1980, US) → lancement des politiques néolibérales (dérégulation financière, baisse des impôts, affaiblissement des syndicats).
+- **1983** : Échec de la relance Mauroy et **tournant de la rigueur** en France → engagement dans la désinflation et la dérégulation financière ==(loi bancaire de **1984** et création du MATIF en **1986**)==.
+- **1992** : Publication de *Finance internationale* par **Henri Bourguinat** (formulation de la **règle des 3-D** : Dérégulation, Décloisonnement, Désintermédiation).
+
+---
+
+### Années 2000 – Aujourd'hui : Crises financières et remise en cause du modèle actionnarial
+
+- **==2000==** : Éclatement de la **bulle Internet** (krach des valeurs technologiques).
+- **2007** : Référence statistique sur le poids des PME dans la création d'emplois (2/3 des emplois jeunes).
+- **2007–2008** : **Crise des subprimes / crise financière mondiale** → remise en cause du modèle *shareholder* (actionnarial) au profit du modèle *stakeholder* (parties prenantes et responsabilité sociétale/environnementale).
